@@ -10,7 +10,7 @@ FILE="_posts/${DATE}-${SLUG}.md"
 if [ -f "$FILE" ]; then
   echo "File already exists: $FILE"
   echo "Opening for editing..."
-  ${EDITOR:-nano} "$FILE"
+  ${EDITOR:-vi} "$FILE"
   exit 0
 fi
 
@@ -32,4 +32,4 @@ E = mc^2
 EOF
 
 echo "Created: $FILE"
-${EDITOR:-nano} "$FILE"
+${EDITOR:-vi} "$FILE"
